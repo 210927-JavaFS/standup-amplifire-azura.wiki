@@ -6,5 +6,5 @@ Welcome to the standup-amplifire-azura wiki!
 * Felton: eclipse add on problems will just download Suit,  plan on reviewing todays zoom teaching - want to look ahead in javascript tutorials 
 * Xuanwei: I installed the softwares successfully. Can't wait to learn more and find out our project on Wednesday. 
 * Matt: Installed software through manual installs.
-* Luis
+* Luis Installed the necessary applications and software. I plan to look more into navigating my way through github and using git commands in the terminal.
 * Karl
