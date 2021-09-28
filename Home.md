@@ -5,6 +5,6 @@ Welcome to the standup-amplifire-azura wiki!
 * Jeron: Installed software successfully, ran into slight problem with java but handled it after a few hours.
 * Felton
 * Xuanwei
-* Matt
+* Matt: Installed software through manual installs.
 * Luis
 * Karl
