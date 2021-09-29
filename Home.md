@@ -3,6 +3,7 @@ Welcome to the standup-amplifire-azura wiki!
 09/29/21
 * Xuanwei: Reviewed notes, mostly on SDLC and Git. Looking forward to learn about exception handling and the project! 
 * Jeron: Worked on familiarizing myself with Git
+* Matt: Reviewed notes form day and curriculum on Revature Pro. Starting familiarizing myself with git and github. Continue looking at Java curriculum and notes 
 
 
 09/28/21
