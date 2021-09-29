@@ -5,6 +5,7 @@ Welcome to the standup-amplifire-azura wiki!
 * Jeron: Worked on familiarizing myself with Git
 * Matt: Reviewed notes form day and curriculum on Revature Pro. Starting familiarizing myself with git and github. Continue looking at Java curriculum and notes 
 * Karl: reviewed course material for SDLC, Java, and GIT. compiled Java without IDE, compiled Java with STS.
+* Luis: Looked into using github for teamwork. Also looked into Maven a bit.
 
 
 09/28/21
@@ -12,5 +13,5 @@ Welcome to the standup-amplifire-azura wiki!
 * Felton: eclipse add on problems will just download Suit,  plan on reviewing todays zoom teaching - want to look ahead in javascript tutorials 
 * Xuanwei: I installed the softwares successfully. Can't wait to learn more and find out our project on Wednesday. 
 * Matt: Installed software through manual installs.
-* Luis Installed the necessary applications and software. I plan to look more into navigating my way through github and using git commands in the terminal.
+* Luis: Installed the necessary applications and software. I plan to look more into navigating my way through github and using git commands in the terminal.
 * Karl: installed all required applications, joined Git, joined squad Amplifiere - Azure
