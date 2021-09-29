@@ -1,5 +1,7 @@
 Welcome to the standup-amplifire-azura wiki!
 
+09/29/21
+* Xuanwei: Reviewed notes, mostly on SDLC and Git. Looking forward to learn about exception handling and the project! 
 
 09/28/21
 * Jeron: Installed software successfully, ran into slight problem with java but handled it after a few hours.
