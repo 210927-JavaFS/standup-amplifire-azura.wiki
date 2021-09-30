@@ -1,5 +1,9 @@
 Welcome to the standup-amplifire-azura wiki!
 
+09/30/21
+* Jeron: Worked on git pull, push, commit, etc. Took a minute but figured it out with time. Starting the project soon (first goal is to pull it into my repository)
+
+
 09/29/21
 * Xuanwei: Reviewed notes, mostly on SDLC and Git. Looking forward to learn about exception handling and the project! 
 * Jeron: Worked on familiarizing myself with Git
