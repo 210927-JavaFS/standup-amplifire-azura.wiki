@@ -2,6 +2,7 @@ Welcome to the standup-amplifire-azura wiki!
 
 09/30/21
 * Jeron: Worked on git pull, push, commit, etc. Took a minute but figured it out with time. Starting the project soon (first goal is to pull it into my repository)
+* Luis: Looking into using PostgreSQL, JUnit testing, and the DAO pattern. Plotting the overall structure of project zero. Plan to look into other necessary technologies for project zero.
 
 
 09/29/21
