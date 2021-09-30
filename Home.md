@@ -6,6 +6,7 @@ Welcome to the standup-amplifire-azura wiki!
 * Matt: Worked on git with team. Reviewed notes. Working on project. Added project repository to STS. Worked on outlining classes and attributes for project. Will continue outlining and building base classes
 * Felton : downloaded project 0 to local repository. reviewed first two OOP pillars covered. git hub familiarization. 
 * Xuanwei: Tried forking and branching on a different repository. Didn't figure out how to solve complex merge conflicts. Gonna continue trying today and excited to learn more. 
+* Karl: created Kanban / Project Backlog in my individual repository for project0, researched existing precedents for project 0 components online
 
 
 09/29/21
