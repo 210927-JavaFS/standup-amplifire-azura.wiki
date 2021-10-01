@@ -3,6 +3,7 @@ Welcome to the standup-amplifire-azura wiki!
 10/01/21
 * Matt: Started working on Classes for project 0. Will look into PostgresSQL and Maven over weekend
 * Luis - Learned more about using gitbash terminal commands. Made an attempt to organize a proper class hierarchy for Project0. Read the some of the documentation for Maven and STS4. I plan to learn more about how to implement Maven, PostgreSQL, and JUnit testing.
+* Xuanwei: Solved fork-merge conflicts with github desktop. Came up with an generic Project0 Backlog. Revivewed on creating MyError, MyCheckedException, and MyRuntimeException Handling. Today I'm planning to refine P0 backlogs this weekend and picking out my Sprint Backlog for next week. 
 
 09/30/21
 * Jeron: Worked on git pull, push, commit, etc. Took a minute but figured it out with time. Starting the project soon (first goal is to pull it into my repository)
