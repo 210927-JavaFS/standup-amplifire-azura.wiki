@@ -1,5 +1,8 @@
 Welcome to the standup-amplifire-azura wiki!
 
+10/4/2021 - 10/5/2021
+* Matt: Outlined for project and sorted classes into a plan. Reviewed week 1 notes and discussions for QC on Monday. Followed up on logback and JUnit testing.
+
 10/01/21
 * Matt: Started working on Classes for project 0. Will look into PostgresSQL and Maven over weekend
 * Luis - Learned more about using gitbash terminal commands. Made an attempt to organize a proper class hierarchy for Project0. Read the some of the documentation for Maven and STS4. I plan to learn more about how to implement Maven, PostgreSQL, and JUnit testing.
