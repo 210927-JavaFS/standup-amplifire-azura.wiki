@@ -1,6 +1,6 @@
 10/4/2021 - 10/5/2021
 
 * Matt: Outlined for project and sorted classes into a plan. Reviewed week 1 notes and discussions for QC on Monday. Followed up on logback and JUnit testing.
-* Karl: reviewed Java course materials for Week1.
+* Karl: reviewed Java course materials for Week1. Updated Scrumban for project0 to include 3-Layer architecture.
 * Jeron: Also reviewed last weeks course materials (having problems understnding singleton and factory fully).
 * Felton: reviewed CQ questions and week 1  notes, familiarize self with maven dependencies. scanner class practice , I plan to make a class heiarvhy for for project 0 today after training and then to provide a scanner for login. 
