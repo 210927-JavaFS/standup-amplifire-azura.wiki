@@ -1,6 +1,7 @@
 10/6/2021
 * Matt: Wrote UserController class for project 0. Created testing methods using JUnit. Added Logback and JUnit dependencies to project
 * Jeron: created skeleton file for p0 and started working on UI scanner.
+* Felton: added classes for hierarchy , scanner created.
 
 10/4/2021 - 10/5/2021
 
