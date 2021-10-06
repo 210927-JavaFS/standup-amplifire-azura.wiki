@@ -3,6 +3,7 @@
 * Jeron: created skeleton file for p0 and started working on UI scanner.
 * Xuanwei: Reviewed logging, had trouble understanding pom.xml edits and files from src.main.resources like logback.xml. Gonna learn about the AWS today. 
 * Felton: added classes for hierarchy , scanner created.
+* Karl: uploaded git syntax notes to group standup git repository main page, signed up for hackerrank and AWS.
 
 
 10/4/2021 - 10/5/2021
