@@ -1,7 +1,9 @@
 10/6/2021
 * Matt: Wrote UserController class for project 0. Created testing methods using JUnit. Added Logback and JUnit dependencies to project
 * Jeron: created skeleton file for p0 and started working on UI scanner.
+* Xuanwei: Reviewed logging, had trouble understanding pom.xml edits and files from src.main.resources like logback.xml. Gonna learn about the AWS today. 
 * Felton: added classes for hierarchy , scanner created.
+
 
 10/4/2021 - 10/5/2021
 
@@ -9,3 +11,4 @@
 * Karl: reviewed Java course materials for Week1. Updated Scrumban for project0 to include 3-Layer architecture. Used Bash to download demos repository from GitHub
 * Jeron: Also reviewed last weeks course materials (having problems understnding singleton and factory fully).
 * Felton: reviewed CQ questions and week 1  notes, familiarize self with maven dependencies. scanner class practice , I plan to make a class heiarvhy for for project 0 today after training and then to provide a scanner for login. 
+* Xuanwei: As a discord group, we reviewed for QC and helped each other answer questions on Project0. I finished creating a shopping backlog but thinks it might be too difficult to implement. Did QC on Monday, Learned about Logging and JUnit testing, TDD. Going to review logging, logback levels, and different annotations of JUnit testing later today. 
