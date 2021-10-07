@@ -2,7 +2,7 @@
 * Jeron: Used default logger setup (what we learned in class) and put it inside p0, not sure how to implement it yet but at least it's there.
 * Matt: Created methods for account manipulation. Outlined setup for account and user database.
 * Xuanwei: Revivewed logging, logback.xml is basically format of logs and where to save it. General P0 structure done. Made some methods too. 
-
+* Karl: implementing methods for project_0, thinking about how to integrate classes with 3-Layer Architecture via packages.
 
 
 10/6/2021
