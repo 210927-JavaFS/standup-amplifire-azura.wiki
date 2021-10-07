@@ -1,3 +1,8 @@
+10/7/21
+* Jeron: Used default logger setup (what we learned in class) and put it inside p0, not sure how to implement it yet but at least it's there.
+
+
+
 10/6/2021
 * Matt: Wrote UserController class for project 0. Created testing methods using JUnit. Added Logback and JUnit dependencies to project
 * Jeron: created skeleton file for p0 and started working on UI scanner.
