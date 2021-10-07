@@ -1,5 +1,6 @@
 10/7/21
 * Jeron: Used default logger setup (what we learned in class) and put it inside p0, not sure how to implement it yet but at least it's there.
+* Matt: Created methods for account manipulation. Outlined setup for account and user database.
 
 
 
