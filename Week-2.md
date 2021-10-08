@@ -1,6 +1,7 @@
 10/8/21
 * Xuanwei: implemented some P0 validation check, reviewed SQL join, cardinality, 3NF, alias, views, UNION, ORDER BY GROUP BY HAVING. Scalar and aggregate functions. 
 * Matt: reviewed SQL. Worked on project 0. Redesigned layout of project 0
+
 10/7/21
 * Jeron: Used default logger setup (what we learned in class) and put it inside p0, not sure how to implement it yet but at least it's there.
 * Matt: Created methods for account manipulation. Outlined setup for account and user database.
