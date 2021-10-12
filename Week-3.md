@@ -9,3 +9,4 @@
 
 * Karl: Blocker #1: I am getting "ERROR: relation "avengers" does not exist when I invoke the menuController options in my version of HelloJDBC.java.  I have confirmed that the table avengers exists in DBeaver. I am wondering if the table is not seen by the Java application. Maybe it is because I built HelloJDBC from scratch or maybe it is because my IP Address has changed and AWS RDS no longer sees my connection. Blocker #2: After integrating Revature demo "HelloLogging" driver logic and dependencies to project_0, the project builds. When I run the project, I am getting "Wrong number of arguments. Usage: java ch.gos.logback.classic.net.SimpleSocketServer port configFile"
 * Felton: I plan to create service for user and controller for user. review sql statements - html,css curriculum review.
+* Matt: Finished get balance display method. Started roles method
