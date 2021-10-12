@@ -2,4 +2,8 @@
 
 * Matt: Built controller, Dao, and services packages and classes. Finished menu systems for project 0. Reviewed SQL, JUnit, Logback.
 * Xuanwei: Built DAO, Util. Noticing my design doesn't have 3 tables in SQL yet. Menu complete. Need to make JUnit and Logback, and review JDBC.  
-* Karl: Implementing foundations for 3-Layer Architecture, Logging, JUnit Test Driven Architecture, and JDBC remote database connectivity via AWS RDS service by adding components of the corresponding Revature demos to our original Project_0 structure.
+* Karl: Implementing foundations for 3-Layer Architecture, Logging, JUnit Test Driven Architecture (TDD), and JDBC remote database connectivity via Amazon Web Services (AWS) Remote Database Service (RDS) by adding components of the corresponding Revature demos to our original Project_0 structure.
+
+10/12/2021
+
+* Karl: Blocker: I am getting "ERROR: relation "avengers" does not exist when I invoke the menuController options in my version of HelloJDBC.java.  I have confirmed that the table avengers exists in DBeaver. I am wondering if the table is not seen by the Java application. Maybe it is because I built HelloJDBC from scratch or maybe it is because my IP Address has changed and AWS RDS no longer sees my connection.
