@@ -1,3 +1,6 @@
+10/13/2021
+* Matt: Transactions working, Able to search for accounts, Display accounts and balances. Need to create login logic and logic to select roles for menus
+
 10/11/2021
 
 * Matt: Built controller, Dao, and services packages and classes. Finished menu systems for project 0. Reviewed SQL, JUnit, Logback.
