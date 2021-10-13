@@ -1,6 +1,3 @@
-10/13/2021
-* Matt: Transactions working, Able to search for accounts, Display accounts and balances. Need to create login logic and logic to select roles for menus
-
 10/11/2021
 
 * Matt: Built controller, Dao, and services packages and classes. Finished menu systems for project 0. Reviewed SQL, JUnit, Logback.
@@ -14,3 +11,7 @@
 * Felton: I plan to create service for user and controller for user. review sql statements - html,css curriculum review.
 * Matt: Finished get balance display method. Started roles method
 * Xuanwei: Successfully connected to JDBC, Change pwd works now, needs to add encrypt and decryption wherever I need verification. After making many methods non-static, the program stopped running. 
+
+10/13/2021
+
+* Karl: resolved bugs related to Blocker issues reported yesterday with help from Tim Gattie. Using DBeaver to create tables for project_0 in 3NF and inserting sample data.
