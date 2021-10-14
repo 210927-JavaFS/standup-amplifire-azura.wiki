@@ -18,7 +18,7 @@ lacking login.
 * Karl: resolved bugs related to Blocker issues reported yesterday with help from Tim Gattie. Using DBeaver to create tables for project_0 in 3NF and inserting sample data.
 * Felton: still need to figure good connection between controller and database. transaction methods complete 
 must find way to call them all 
-
+* Xuanwei: program runs now since I made stuff static again. makeNewAccount, getting its accountId by taking last account's id, and Add User to account now works. 
 
 10/14/2021
 * Karl: integrating Revature demo HelloJDBC into project_0. Established a working db connection to a cloud hosted database at AWS RDS. Able to read contents of remote datatable called bankuseraddress from project_0 java/maven application. Adding support for additional tables and classes based on HelloJDBC precedent.
