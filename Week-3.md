@@ -19,7 +19,8 @@ lacking login.
 * Felton: still need to figure good connection between controller and database. transaction methods complete 
 must find way to call them all 
 
-10/14/2021
 
+10/14/2021
 * Karl: integrating Revature demo HelloJDBC into project_0. Established a working db connection to a cloud hosted database at AWS RDS. Able to read contents of remote datatable called bankuseraddress from project_0 java/maven application. Adding support for additional tables and classes based on HelloJDBC precedent.
 *felton: lacking service display.
+* Xuanwei: Connected Deposit, Withdraw, transfer to JDBC, password encrypted, moved a bunch of methods from Service to UserController. Change password and login, list all account of User/list all user of Account. gonna start implementing clerk/admin methods now. 
