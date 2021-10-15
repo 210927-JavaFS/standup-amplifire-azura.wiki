@@ -32,7 +32,7 @@ must find way to call them all
 
 10/15/2021 - Sprint Retrospective
 * Xuanwei: Finished JUnit testing, added option to exit account selection when they have no account. P0 presentation: didn't present account creation and AddUserToAccount, nor did I present HomeMenu or joint account, or ER diagram. Gotta review everything from this week since the project ate a lot of my time and attention. Thinking back I should've slept more instead of dwelling on 5 points of content until 4am. Sprints were nicely distributed. Did Java first, then Service layer, then the DAO and JDBC which was the most fun part. Prolly should've done controller earlier and better so wouldn't have to move around methods so much later. 
-* Matt: 
+* Matt: Would like to work in functioning JUnit testing, and more logs. Need to work on implementation logic for user selection menus. Will follow up with 3 layer architecture to make sure it is implemented correctly. Also would double check exceptions and make sure they are being thrown cottectly.
 * Felton:
 * Jeron: Overall proud of what was created. That being said I'd love to be able to implement the newUser() method more, as well as clean and structure the code i have. Also would like to add stretch goals into it.
 * Karl:
