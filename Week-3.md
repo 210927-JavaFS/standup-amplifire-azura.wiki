@@ -27,7 +27,7 @@ must find way to call them all
 * Matt: Finished menu system on project. Create JUnit testing, and logging. Started implementation of stretch goals
 
 10/15/2021 - Sprint Retrospective
-* Xuanwei: Finished JUnit testing， added option to exit account selection when they have no account. P0 presentation: didn't present account creation and AddUserToAccount, nor did I present HomeMenu or joint account, or ER diagram. Gotta review everything from this week since the project ate a lot of my time and attention. Thinking back I should've slept more instead of dwelling on 5 points of content until 4am. Sprints were nicely distributed. Did Java first, then Service layer, then the DAO and JDBC which was the most fun part. Prolly should've done controller better so didn't have to move around methods so much later. 
+* Xuanwei: Finished JUnit testing, added option to exit account selection when they have no account. P0 presentation: didn't present account creation and AddUserToAccount, nor did I present HomeMenu or joint account, or ER diagram. Gotta review everything from this week since the project ate a lot of my time and attention. Thinking back I should've slept more instead of dwelling on 5 points of content until 4am. Sprints were nicely distributed. Did Java first, then Service layer, then the DAO and JDBC which was the most fun part. Prolly should've done controller earlier and better so wouldn't have to move around methods so much later. 
 * Matt: 
 * Felton:
 * Jeron:
