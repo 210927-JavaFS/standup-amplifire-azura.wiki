@@ -25,3 +25,10 @@ must find way to call them all
 *felton: lacking service display.
 * Xuanwei: Connected Deposit, Withdraw, transfer to JDBC, password encrypted, moved a bunch of methods from Service to UserController. Change password and login, list all account of User/list all user of Account. gonna start implementing clerk/admin methods now. 
 * Matt: Finished menu system on project. Create JUnit testing, and logging. Started implementation of stretch goals
+
+10/15/2021 - Sprint Retrospective
+* Matt: 
+* Felton:
+* Xuanwei:
+* Jeron:
+* Karl:
