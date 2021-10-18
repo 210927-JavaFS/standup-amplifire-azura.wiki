@@ -1,6 +1,6 @@
 10/18/2021
 
-Matt:
+Matt: Reviewed week 1 material. Created kanban board for whole projects and for sprints of 3-4 days. Started project 1, created JUnit testing structure, created methods to find all reimbursements, find one reimbursement, add user, and log in.
 
 Jeron:
 
