@@ -1,3 +1,15 @@
+10/20/2021
+
+Matt: Scrapped current structure and rebuilt project using Hibernate. Created classes for tables to reference, created user and employee dao, and implemented thos daos.
+
+Jeron:
+
+Karl:
+
+Felton:
+
+Xuanwei:
+
 10/19/2021
 
 Matt: Reviewed custom exceptions to make sure included in project correctly. Worked on JUnit testing to get current tests to pass.
