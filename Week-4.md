@@ -8,7 +8,7 @@ Karl:
 
 Felton:
 
-Xuanwei:
+Xuanwei: Reviewed Fetch, Javalin, JS, HTML requests, and did Quiz 3 and start catching up with material. Hibernate Connection wasn't successful. Gonna start building that Today. 
 
 
 10/18/2021
