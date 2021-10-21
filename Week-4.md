@@ -8,7 +8,7 @@ Karl:
 
 Felton:
 
-Xuanwei:
+Xuanwei: Figured out why JS won't update into browser. Reviewed more notes. 
 
 10/19/2021
 
