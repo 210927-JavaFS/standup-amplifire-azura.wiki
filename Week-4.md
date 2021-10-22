@@ -1,3 +1,7 @@
+10/22/2021
+
+Matt: Created login classes (service layer and controllers). Wrote JS for login.
+
 10/21/2021
 
 Matt: Finished building of backend. Created Javalin connection. Started html page for login, created js for loging
