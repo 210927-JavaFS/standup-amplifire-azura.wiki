@@ -1,0 +1,11 @@
+10/25/21
+
+Jeron: 
+
+Matt: Created functions in JavaScript to pull data from server and place in tables. Plan to re-create tables tonight using better Hibernate method
+
+Xuanwei: 
+
+Felton:
+
+Karl: 
