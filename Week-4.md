@@ -2,11 +2,13 @@
 
 Matt: Created login classes (service layer and controllers). Wrote JS for login.
 Felton: training video reviewed created models- problem seeing wher to connect user to Reimbursement or vice versa
+Xuanwei: Finished building DAOs. Tried getting webhooks to work but still not working.
 
 10/21/2021
 
 Matt: Finished building of backend. Created Javalin connection. Started html page for login, created js for loging
 Felton: hibernate review on creation of sessions.
+Xuanwei: Finished building models. 
 
 10/20/2021
 
