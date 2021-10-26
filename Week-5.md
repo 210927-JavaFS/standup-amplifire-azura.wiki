@@ -6,9 +6,8 @@ Matt: Update relationships in Java to push to sql database. Will finish backend 
 
 Xuanwei:  
 
-Felton:
+Felton: I re created entities in my table will need to review docker and angular notes.
 
-Karl: 
 
 10/25/21
 
