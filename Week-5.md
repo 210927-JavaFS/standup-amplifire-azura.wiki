@@ -4,7 +4,7 @@ Jeron:
 
 Matt: Tried to add reimbursement method. Code broke and reverted back to previous build
 
-Xuanwei:  
+Xuanwei:  Angular continued. Login page set up but logins aren't successful. 
 
 Felton: connection problems solved to postman , want to edit controllers and review angular notes tonight. 
 
