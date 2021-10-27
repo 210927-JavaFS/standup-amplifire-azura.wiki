@@ -6,7 +6,7 @@ Matt: Tried to add reimbursement method. Code broke and reverted back to previou
 
 Xuanwei:  
 
-Felton:
+Felton: connection problems solved to postman , want to edit controllers and review angular notes tonight. 
 
 
 10/26/21
