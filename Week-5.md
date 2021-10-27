@@ -1,3 +1,14 @@
+10/27/21
+
+Jeron: 
+
+Matt: Tried to add reimbursement method. Code broke and reverted back to previous build
+
+Xuanwei:  
+
+Felton:
+
+
 10/26/21
 
 Jeron: 
