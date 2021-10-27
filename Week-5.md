@@ -4,7 +4,7 @@ Jeron:
 
 Matt: Update relationships in Java to push to sql database. Will finish backend logic to update reimbursements in tables and implement into javascript
 
-Xuanwei:  
+Xuanwei:  Learned Angular. Tried to get my front end and controllers to work right now, but my dao def still needs more functions. 
 
 Felton: I re created entities in my table will need to review docker and angular notes.
 
