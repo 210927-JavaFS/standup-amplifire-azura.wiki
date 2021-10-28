@@ -3,34 +3,34 @@
 
 10/27/21
 
-Jeron: 
+* Jeron: 
 
-Matt: Tried to add reimbursement method. Code broke and reverted back to previous build
+* Matt: Tried to add reimbursement method. Code broke and reverted back to previous build
 
-Xuanwei:  Angular continued. Login page set up but logins aren't successful. 
+* Xuanwei:  Angular continued. Login page set up but logins aren't successful. 
 
-Felton: connection problems solved to postman , want to edit controllers and review angular notes tonight. 
+* Felton: connection problems solved to postman , want to edit controllers and review angular notes tonight. 
 
 
 10/26/21
 
-Jeron: 
+* Jeron: 
 
-Matt: Update relationships in Java to push to sql database. Will finish backend logic to update reimbursements in tables and implement into javascript
+* Matt: Update relationships in Java to push to sql database. Will finish backend logic to update reimbursements in tables and implement into javascript
 
-Xuanwei:  Learned Angular. Tried to get my front end and controllers to work right now, but my dao def still needs more functions. 
+* Xuanwei:  Learned Angular. Tried to get my front end and controllers to work right now, but my dao def still needs more functions. 
 
-Felton: I re created entities in my table will need to review docker and angular notes.
+* Felton: I re created entities in my table will need to review docker and angular notes.
 
 
 10/25/21
 
-Jeron: 
+* Jeron: 
 
-Matt: Created functions in JavaScript to pull data from server and place in tables. Plan to re-create tables tonight using better Hibernate method
+* Matt: Created functions in JavaScript to pull data from server and place in tables. Plan to re-create tables tonight using better Hibernate method
 
-Xuanwei: Reviewed notes from Javalin. 
+* Xuanwei: Reviewed notes from Javalin. 
 
-Felton:
+* Felton:
 
-Karl: 
+* Karl: 
