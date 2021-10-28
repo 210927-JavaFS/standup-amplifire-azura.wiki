@@ -1,3 +1,6 @@
+10/28/21
+* Xuanwei: Login works now, getAllReimb having internal server error 500. Might try to create a separate component for manager to approve tickets. 
+
 10/27/21
 
 Jeron: 
