@@ -2,6 +2,7 @@
 * Xuanwei: Login works now, getAllReimb having internal server error 500. Might try to create a separate component for manager to approve tickets. 
 * Felton: working on front end to grab all of my java objects to display .I believe my backend is finished. yesterday was lots of code error searching for the group; good success small fixes remain . will still need to review notes of angular
 * Matt: Get all users displaying properly on HTML page. Still having issues with adding Reimbursement.
+* Jeron: Implementattion done to the best of my ability, now tyring to finish servces and controllers, gonna work on the front and as well so that I at least have something
 
 10/27/21
 
