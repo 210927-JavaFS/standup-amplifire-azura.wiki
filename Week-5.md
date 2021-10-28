@@ -5,7 +5,7 @@
 
 10/27/21
 
-* Jeron: 
+* Jeron: Worked on making up work missed monday/ last week, worked on DAOImp of full stack app.
 
 * Matt: Tried to add reimbursement method. Code broke and reverted back to previous build
 
@@ -16,7 +16,7 @@
 
 10/26/21
 
-* Jeron: 
+* Jeron: worked on DAO of full stack app
 
 * Matt: Update relationships in Java to push to sql database. Will finish backend logic to update reimbursements in tables and implement into javascript
 
@@ -27,7 +27,7 @@
 
 10/25/21
 
-* Jeron: 
+* Jeron: Created Entitiy tables in project
 
 * Matt: Created functions in JavaScript to pull data from server and place in tables. Plan to re-create tables tonight using better Hibernate method
 
