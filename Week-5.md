@@ -1,5 +1,6 @@
 10/29/21
 * Xuanwei: getAllUser, getAllReimb, login, broke everything when implementing addReimb and resolveReimb. Bug prolly in frontend, reimbController/service. Need to spend more time with Angular
+* Matt: fixed issue with adding reimbursements to database from html page. Will finish adding functionality, and convert to angular
 
 10/28/21
 * Xuanwei: Login works now, getAllReimb having internal server error 500. Might try to create a separate component for manager to approve tickets. 
