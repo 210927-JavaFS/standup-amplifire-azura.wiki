@@ -1,3 +1,6 @@
+10/29/21
+* Xuanwei: "getAllUser, getAllReimb, login, broke everything when implementing addReimb and resolveReimb. Bug prolly in frontend, reimbController/service. Need to spend more time with Angular"
+
 10/28/21
 * Xuanwei: Login works now, getAllReimb having internal server error 500. Might try to create a separate component for manager to approve tickets. 
 * Felton: working on front end to grab all of my java objects to display .I believe my backend is finished. yesterday was lots of code error searching for the group; good success small fixes remain . will still need to review notes of angular
