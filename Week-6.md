@@ -1,3 +1,6 @@
+11/04/2021
+* Blake: Yesterday did our project presentations, and teams were shifted around. We also learned more about spring boot and did QC. Today I expect we'll get assigned project 2 and talk about how we can break it down into pieces to work on individually.
+
 11/03/2021
 * Matt: Issue with view pending reimbursement in project 1. Did not get logic written on front end for it. Would have like to get that written, and worked on converting page to a SPA. Lost two buttons while cleaning up HTML.
 
