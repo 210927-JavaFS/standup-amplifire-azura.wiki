@@ -1,3 +1,6 @@
+11/05/2021
+Talked through methodology of project. Looked into specifics of how to access data from Spotify API. Wrote up proposal for application that will buidl user profiles based on currents music interests, match with profiles that have similar interests and recommend songs and artists based on those similar profiles. Will figure out next steps based on proposal approval. Possible may look into making front end UI.
+
 11/04/2021
 * Blake: Yesterday did our project presentations, and teams were shifted around. We also learned more about spring boot and did QC. Today I expect we'll get assigned project 2 and talk about how we can break it down into pieces to work on individually.
 * Matt: Completed presentations of project 1. Worked on spring boot with angular front end tutorial. 
