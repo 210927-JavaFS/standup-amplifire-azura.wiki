@@ -1,6 +1,7 @@
 11/9/2021
 * Xuanwei: Reviewed Spring wiring, MVC, and Spring Boot. Glanced over Spring Data and general setup of PokeAngular. 
 * Matt: Worked on login component more for Project 2. Have authorization through token figured out. Will possibly need to build another component to test the redirect after login.
+* Blake: Yesterday I didn't work on the project, but today, I'll pull what everyone has been working and see what I can add.
 
 11/8/2021
 * Blake Dobbins: This weekend I didn't do a lot on the project on my own. I only built that ERS diagram and added a couple more Kanban boards. I mostly just studied for today's QC.
