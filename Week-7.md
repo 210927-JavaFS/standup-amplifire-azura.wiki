@@ -1,5 +1,6 @@
 11/8/2021
 * Blake Dobbins: This weekend I didn't do a lot on the project on my own. I only built that ERS diagram and added a couple more Kanban boards. I mostly just studied for today's QC.
 * Matt: Built skeleton backend with base functions. Started login component in Angular
+* Xuanwei: I've been studying stuff that I didn't understand from the previous QCs instead of the next one. Gotta push myself a little more since I'm starting to panic about P2. Watching demo videos is helpful but too slow, as I've just finished watching Angular recordings, but didn't have time to review all Angular notes. Came into the Spring QC completely unprepared. I should ask for some suggestions on setting the priorities right to be more helpful for the team. 
 
 As a group, we talked about broad project set up, specifically including what tables we would need for the backend.
