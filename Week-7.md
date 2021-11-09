@@ -1,3 +1,6 @@
+11/9/2021
+* Xuanwei: Reviewed Spring wiring, MVC, and Spring Boot. Glanced over Spring Data and general setup of PokeAngular. 
+
 11/8/2021
 * Blake Dobbins: This weekend I didn't do a lot on the project on my own. I only built that ERS diagram and added a couple more Kanban boards. I mostly just studied for today's QC.
 * Matt: Built skeleton backend with base functions. Started login component in Angular
