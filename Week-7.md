@@ -2,6 +2,7 @@
 * Xuanwei: finally finished Angular notes. Have trouble with a few concepts so planning to watch demo and the Spring/Angular project. 
 * Jeron: going to work on trying to create a view to display users top 5 artists in Angular
 * Blake: Yesterday I reworked our Java models, handlers and services. Today I want to see about creating an Angular component to interact with those handlers. 
+* Matt: Working on OAuth authorization for Spotify API. Having issue with POST request. Will work through that today 
 
 
 11/9/2021
