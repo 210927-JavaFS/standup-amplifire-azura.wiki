@@ -1,3 +1,6 @@
+11/10/2021
+* Xuanwei: finally finished Angular notes. Have trouble with a few concepts so planning to watch demo and the Spring/Angular project. 
+
 11/9/2021
 * Xuanwei: Reviewed Spring wiring, MVC, and Spring Boot. Glanced over Spring Data and general setup of PokeAngular. 
 * Matt: Worked on login component more for Project 2. Have authorization through token figured out. Will possibly need to build another component to test the redirect after login.
