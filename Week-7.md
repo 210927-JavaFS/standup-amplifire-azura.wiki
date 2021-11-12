@@ -1,4 +1,7 @@
 11/11/2021
+* Everyone: Today we talked more about our components and some of the problems we're having. The project is starting to come together though. We also discussed everything upcoming beyond project 2. We're planning on editing some of our Java but not majorly and finishing up the Angular components.
+
+11/11/2021
 * Everyone: The Java is mostly done, but today we've decided to add the ability to store users' top 5 artists. This will let us display this information to other users because we won't be able to get other users' information without their being logged in. We also talked about how the user interface will be set up (going to use a navigation bar). The Spotify authorization seems to be working, and we're going to continue to work on our Angular Components. 
 
 11/10/2021
