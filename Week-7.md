@@ -1,3 +1,6 @@
+11/15/2021
+*Everyone: We talked more about some of the issues coming up, and what we still have left to do. Overall, we have more user validation, persisting data correctly, getting the pipeline set up, and the favorite users working correctly left. 
+
 11/12/2021
 * Everyone: Today we talked more about our components and some of the problems we're having. The project is starting to come together though. We also discussed everything upcoming beyond project 2. We're planning on editing some of our Java but not majorly and finishing up the Angular components.
 
@@ -7,7 +10,7 @@
 11/10/2021
 * Xuanwei: finally finished Angular notes. Have trouble with a few concepts so planning to watch demo and the Spring/Angular project. 
 * Jeron: going to work on trying to create a view to display users top 5 artists in Angular
-* Blake: Yesterday I reworked our Java models, handlers and services. Today I want to see about creating an Angular component to interact with those handlers. 
+* Blake: Yesterday I reworked our Java models, handlers and services. Today I want to see about creating an Angular component to send requests to those handlers. 
 * Matt: Working on OAuth authorization for Spotify API. Having issue with POST request. Will work through that today 
 
 
