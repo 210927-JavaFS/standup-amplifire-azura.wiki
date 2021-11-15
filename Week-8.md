@@ -1,2 +1,2 @@
 11/15/2021
-* 
+*Everyone: We talked more about some of the issues coming up, and what we still have left to do. Overall, we have more user validation, persisting data correctly, getting the pipeline set up, and the favorite users working correctly left.
