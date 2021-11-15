@@ -1,4 +1,4 @@
-11/11/2021
+11/12/2021
 * Everyone: Today we talked more about our components and some of the problems we're having. The project is starting to come together though. We also discussed everything upcoming beyond project 2. We're planning on editing some of our Java but not majorly and finishing up the Angular components.
 
 11/11/2021
